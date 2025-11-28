@@ -15,7 +15,7 @@ app.add_middleware(
 )
 
 # Configure Gemini
-genai.configure(api_key="AIzaSyAysox7rlgE1BWe1WU8L4Zof_fBzmQh2uw")
+genai.configure(api_key="AIzaSyBlhg_8vfUHJMzL7I_maidnXs1IubWkhtI")
 model = genai.GenerativeModel("gemini-2.5-flash")
 
 # PDF extractor
